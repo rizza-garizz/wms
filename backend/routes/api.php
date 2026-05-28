@@ -18,7 +18,7 @@ Route::post('/auth/login', [AuthController::class, 'login']);
 
 // Protected Routes
 Route::middleware('auth:sanctum')->group(function () {
-    Route::get('/user', function (Request $request) { return $request->user(); });
+    Route::get('/user', [AuthController::class, 'user']);
     Route::post('/auth/logout', [AuthController::class, 'logout']);
 
     // =====================================
@@ -84,4 +84,7 @@ Route::middleware('auth:sanctum')->group(function () {
     // Notifications
     Route::get('/notifications', [OperationalController::class, 'getNotifications']);
     Route::put('/notifications/{id}/read', [OperationalController::class, 'markNotificationRead']);
+    
+    // Dashboard Stats
+    Route::get('/dashboard/stats', [OperationalController::class, 'getDashboardStats']);
 });

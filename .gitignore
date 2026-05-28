@@ -4,8 +4,15 @@ vendor/
 
 # Environment
 .env
-.env.backup
-.env.production
+*.env
+*.env.*
+**/.env
+**/.env.*
+!.env.example
+!.env.*.example
+!**/.env.example
+!**/.env.*.example
+
 
 # IDE
 .idea/
@@ -36,3 +43,6 @@ bootstrap/cache/*
 # Misc
 npm-debug.log
 yarn-error.log
+php83.zip
+php83/
+vc_redist.x64.exe

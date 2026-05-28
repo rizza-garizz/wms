@@ -1,8 +1,6 @@
 <?php
 
 use Illuminate\Support\Str;
-use Pdo\Mysql;
-
 return [
 
     /*
@@ -127,10 +125,7 @@ return [
     |
     */
 
-    'migrations' => [
-        'table' => 'migrations',
-        'update_date_on_publish' => true,
-    ],
+    'migrations' => 'migrations',
 
     /*
     |--------------------------------------------------------------------------
